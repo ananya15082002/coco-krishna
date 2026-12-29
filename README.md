@@ -6,7 +6,7 @@ On a full moon night, Coco sits in front of Krishna ji in an old grey stone temp
 
 In his little head, Krishna ji looks back. The cold stone turns warm and full of colour. Krishna ji plays the flute for him, they dance on a huge lotus, steal a little makhan together, and Coco finally gets the hug he was waiting for. He gives Krishna ji the only thing he has, his red scarf.
 
-Then morning comes. Everything is grey stone again, and Coco thinks it was only a dream. Until he looks up and sees his scarf on Krishna ji.
+Five minutes later, it's all grey stone again. Coco thinks his mind just wandered off for a bit. Until he looks up and sees his scarf on Krishna ji.
 
 A short video made fully in Python with Blender. Every shot is written as code, and a code panel under the film shows the function behind each shot.
 
