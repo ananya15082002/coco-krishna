@@ -22,4 +22,4 @@ Use `--test` for a single frame or `--quick` for a smaller, faster version. The 
 
 The finished video is in [output/coco_krishna.mp4](output/coco_krishna.mp4).
 
-The code is under the MIT licence. The video is not, all rights reserved.
+The code is under the MIT licence. The video (output/coco_krishna.mp4) is not covered by it. All rights reserved.
