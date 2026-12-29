@@ -1,4 +1,4 @@
-# Five Minutes with Krishna ji
+# Coco's Little Prayer
 
 Coco prays for food or love, god knows.
 
