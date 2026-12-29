@@ -2,6 +2,8 @@
 
 Coco prays for food or love, god knows.
 
+One full moon night, Coco walks into a sleeping temple of grey stone and sits before Krishna ji. One look, and colour runs from Krishna ji's heart into every stone. They play the flute, dance on a giant lotus and steal makhan together, one with a flute and one with a hungry stomach. Coco gets his hug, Krishna ji gets Coco's red scarf, and Coco gets a feather. By morning the temple is stone again, but the scarf and the feather are still there.
+
 A short video made fully in Python with Blender. Every shot is written as code, and a code panel under the film shows the function behind each shot.
 
 Watch it on Instagram: https://www.instagram.com/reel/Dhfs90Xx1Pi/
