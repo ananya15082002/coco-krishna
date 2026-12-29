@@ -21,3 +21,5 @@ python run_all.py
 Use `--test` for a single frame or `--quick` for a smaller, faster version. The output is `coco_krishna.mp4`.
 
 The finished video is in [output/coco_krishna.mp4](output/coco_krishna.mp4).
+
+The code is under the MIT licence. The video is not, all rights reserved.
