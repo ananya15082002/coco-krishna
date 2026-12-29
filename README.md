@@ -1,6 +1,8 @@
 # Coco and Krishna ji
 
-A short video made fully in code. Coco the cat visits a stone temple at night, Krishna ji wakes up and the whole place fills with colour. The scene is built in Blender with Python, and a code panel under the film shows the function behind each shot.
+Coco prays for food or love, god knows.
+
+A short video made fully in Python with Blender. Every shot is written as code, and a code panel under the film shows the function behind each shot.
 
 Watch it on Instagram: https://www.instagram.com/reel/Dhfs90Xx1Pi/
 
